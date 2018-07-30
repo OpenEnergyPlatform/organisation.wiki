@@ -19,8 +19,8 @@ Preliminary decisions per element in the current version are marked with (OK; Re
   * **reference_date**: ja / eintrag überarbeiten / Standard: ISO 8601 prüfen ob UTC Offset inkludieren  / best-practice beispiele geben
   * **start**: OK / Specify best-practice/ Comment: Check ISO 8601
   * **end**: OK / Specify best-practice/ Comment: Check ISO 8601
-  * **UTC-Offset**: NEW! Revise key / Specify best-practice / Comment: Check combination with start/end 
   * **resolution**: OK / Standard: Separate the number and unit with a space
+  * **utc_timezone**: NEW! Revise key / Specify best-practice / Comment: Check combination with start/end 
 ### sources and inputs
 * **sources**: OK
   * **name**: OK
