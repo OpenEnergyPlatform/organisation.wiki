@@ -1,4 +1,4 @@
-[metadata]
+[[metadata]]
 
 Protokoll: 
 Vorstellung der aktuellen Metadatenfassung (1.4) durch RLI und gemeinsame Diskussion je Element.
