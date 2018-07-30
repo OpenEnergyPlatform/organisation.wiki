@@ -24,7 +24,7 @@ Preliminary decisions per element in the current version are marked with (OK; Re
 ### sources and inputs
 * **sources**: OK
   * **name**: OK
-  * **type**: NEU! Specify best-practice (website, documentation, code)
+  * **type**: NEW! Specify best-practice (website, documentation, code)
   * **description**: OK
   * **url**: OK
   * **license**: OK / Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/)
