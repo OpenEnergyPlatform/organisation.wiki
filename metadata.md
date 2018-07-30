@@ -1,6 +1,6 @@
 
 
-## 2018-07-30 OEP-Metadata-Set v1.4 - discussion
+## OEP-Metadata-Set v1.4 - discussion
 
 Presentation of the [current metadata version (v1.4)](https://github.com/OpenEnergyPlatform/examples/blob/5358a6b1abbd3e11d388cda84bbf86e2144136ef/metadata/oep_metadata_example_v1.4.sql) by RLI and discussion per element.  
 Preliminary decisions per element in the current version are marked with (OK; Revise key; Specify best-practice).
