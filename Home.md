@@ -1,3 +1,5 @@
+[metadata]
+
 Protokoll: 
 Vorstellung der aktuellen Metadatenfassung (1.4) durch RLI und gemeinsame Diskussion je Element.
 Vorläufige Entschlüsse je Element in oben verlinkter Version (ja / nein / eintrag überarbeiten / best-practice für eintrag spezifizieren) = Anforderungen an Datenbank inkl. Info zu Überarbeitungen vor Implementierung:
