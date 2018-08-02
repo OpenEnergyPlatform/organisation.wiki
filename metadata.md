@@ -1,6 +1,7 @@
 ## DCAT-AP
 
 * [EC JoinUp](https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic/dcat-ap)
+* [Vokabulare und Dokumente für DCAT-AP.de](https://www.dcat-ap.de/def/)
 * [Deutscher IT-Planungsrats](https://www.it-planungsrat.de/SharedDocs/Sitzungen/DE/2018/Sitzung_26.html?pos=9)
 * [DCAT-AP Validator](http://dcat-ap.semic.eu/dcat-ap_validator.html)
 
