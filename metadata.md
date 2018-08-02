@@ -1,11 +1,14 @@
+## DCAT-AP
 
+* [EC JoinUp](https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic/dcat-ap)
+* [Deutscher IT-Planungsrats](https://www.it-planungsrat.de/SharedDocs/Sitzungen/DE/2018/Sitzung_26.html?pos=9)
+* [DCAT-AP Validator](http://dcat-ap.semic.eu/dcat-ap_validator.html)
 
 ## OEP-Metadata-Set v1.4 - discussion
 
 Presentation of the [current metadata version (v1.4)](https://github.com/OpenEnergyPlatform/examples/blob/5358a6b1abbd3e11d388cda84bbf86e2144136ef/metadata/oep_metadata_example_v1.4.sql) by RLI and discussion per element.  
 Preliminary decisions per element in the current version are marked with (OK; Revise key; Specify best-practice).
 
-### general
 * **title**: OK 
 * **identifier**: Revise key / Comment: use persistent URL (URI), ensure that the metadata exists even when the data is deleted. see [A2](https://www.go-fair.org/fair-principles/a2-metadata-accessible-even-data-no-longer-available/)
 * **description**: OK / Specify best-practice / Comment: Free text field
