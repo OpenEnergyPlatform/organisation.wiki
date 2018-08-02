@@ -1,10 +1,10 @@
 ## DCAT-AP
 
-* [EC JoinUp](https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic/dcat-ap)
-* [Vokabulare und Dokumente für DCAT-AP.de](https://www.dcat-ap.de/def/)
-* [Deutscher IT-Planungsrats](https://www.it-planungsrat.de/SharedDocs/Sitzungen/DE/2018/Sitzung_26.html?pos=9)
-* [DCAT-AP Validator](http://dcat-ap.semic.eu/dcat-ap_validator.html)
-* [DCAT-AP.de Spezifikation](https://www.dcat-ap.de/def/dcatde/1.0.1/spec/specification.pdf)
+1 [EC JoinUp](https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic/dcat-ap)
+1 [Vokabulare und Dokumente für DCAT-AP.de](https://www.dcat-ap.de/def/)
+1 [Deutscher IT-Planungsrats](https://www.it-planungsrat.de/SharedDocs/Sitzungen/DE/2018/Sitzung_26.html?pos=9)
+1 [DCAT-AP Validator](http://dcat-ap.semic.eu/dcat-ap_validator.html)
+1 [DCAT-AP.de Spezifikation](https://www.dcat-ap.de/def/dcatde/1.0.1/spec/specification.pdf)
 
 ## OEP-Metadata-Set v1.4 - discussion
 
