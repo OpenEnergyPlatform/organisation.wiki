@@ -28,40 +28,34 @@ Preliminary decisions per element in the current version are marked with (OK; Re
 | ts_end |  |  |  | Comment: Check ISO 8601 | 
 | ts_resolution |  |  |  | Separate the number and unit with a space | 
 | utc_timezone |  |  |  | NEW! Revise key / Specify best-practice / Comment: Check combination with start/end  | 
-|  |  |  |  |  | 
-|  |  |  |  |  | 
+| **sources** |  |  |  |  | 
+| name |  |  |  |  | 
+| type |  |  |  | NEW! Specify best-practice (website, documentation, code) | 
+| description |  |  |  |  | 
+| url |  |  |  |  | 
+| license|  |  |  | Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/) | 
+| copyright |  |  |  |  | 
+| **license** |  |  |  | Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/) | 
+| id |  |  |  | Standard: SPDX | 
+| name |  |  |  | if no ID | 
+| url |  |  |  | if no ID | 
+| instructions |  |  |  | Standard: [tldrlegal](https://tldrlegal.com) | 
+| copyright |  |  |  |  | 
+| **contributors** |  |  |  |  | 
+| name |  |  |  | Comment: GitHub username possible | 
+| email |  |  |  | Comment: optional | 
+| date |  |  |  | Standard: ISO 8601 | 
+| comment |  |  |  |  | 
+| **resources** |  |  |  |  | 
+| name |  |  |  |  | 
+| format |  |  |  |  | 
+| encoding |  |  |  |  | 
+| fields |  |  |  |  | 
+| _name_ |  |  |  |  | 
+| _description_ |  |  |  |  | 
+| _type_ |  |  |  |  | 
+| _unit_ |  |  |  |  | 
 
-### sources and inputs
-* **sources**: OK
-  * **name**: OK
-  * **type**: NEW! Specify best-practice (website, documentation, code)
-  * **description**: OK
-  * **url**: OK
-  * **license**: OK / Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/)
-  * **copyright**: OK
-### license
-* **license**: OK / Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/)
-  * **ID**: OK / Standard: SPDX
-  * **name**: OK / Comment: if no ID
-  * **url**: OK / Comment: if no ID
-  * **instructions**: OK / Standard: [tldrlegal](https://tldrlegal.com)
-  * **copyright**: OK
-### history
-* **contributors**: OK
-  * **name**: OK / Comment: GitHub username possible
-  * **email**: OK / Comment: optional
-  * **date**: OK / Standard: ISO 8601
-  * **comment**: OK / Specify best-practice 
-### data
-* **resources**: OK
-  * **name**: OK
-  * **format**: OK
-  * **encoding**: OK
-  * **fields**: OK
-    * **name**: OK
-    * **description**: OK
-    * **type**: OK
-    * **unit**: OK
   * **_comment:**: OK / Comment: Comments start with an underscore
     * **_metadata_version**: OK
     * **_metadata_license**: OK
