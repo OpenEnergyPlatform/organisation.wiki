@@ -13,14 +13,15 @@ Preliminary decisions per element in the current version are marked with (OK; Re
 
 |Attribute name |Attribute DCAT-AP name |Source| Status |Comment |
 |---|---|---|---|---|
-|**title**|dct:title |OK | 5.  |    | 
-|   |   |   |   |    | 
-|   |   |   |   |    | 
+| **identifier** | dct:identifier | IR S18 1.1.8  | OK  | Use persistent URL (URI), ensure that the metadata exists even when the data is deleted. see [A2](https://www.go-fair.org/fair-principles/a2-metadata-accessible-even-data-no-longer-available/). In der Regel soll in dct:identifier der „Original-“URI der Datenstruktur hinterlegt werden| 
+| **title** | dct:title | IR S.16 1.1.6.2 | OK | Der Titel einer Datenstruktur oder einer Distribution wird in dct:title hinterlegt. Der Titel sollte dabei a) keine Metadaten, insbesondere keinen Zeit- und Ortsbezug enthalten (diese sollten in den dafür vorgesehenen Metadatenfeldern gemacht werden), b)  menschenlesbar sein. | 
+| **description** | dct:description | Sp S.20 Nr. 24  | OK |  Diese Eigenschaft enthält eine Beschreibung des Kataloges als Freitext. Diese Eigenschaft kann für parallel existierende Sprachversionen der Katalogbeschreibung wiederholt werden.  | 
+|  |  |  |  |   | 
+|  |  |  |  |   | 
+|  |  |  |  |   | 
+|  |  |  |  |   | 
 
-
-* :  
-* **identifier**: Revise key / Comment: use persistent URL (URI), ensure that the metadata exists even when the data is deleted. see [A2](https://www.go-fair.org/fair-principles/a2-metadata-accessible-even-data-no-longer-available/)
-* **description**: OK / Specify best-practice / Comment: Free text field
+* : OK / Specify best-practice / Comment: Free text field
 * **language**: OK / Standard: [IETF (BCP47)](https://tools.ietf.org/html/bcp47)
 * **keywords**: OK / Specify best-practice / Comment: tags or key-value pairs; Insert upper limit against abuse.
 * **spatial**: OK
