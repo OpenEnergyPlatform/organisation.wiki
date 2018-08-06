@@ -15,25 +15,22 @@ Preliminary decisions per element in the current version are marked with (OK; Re
 |---|---|---|---|---|
 | **identifier** | dct:identifier | IR S18 1.1.8  | OK  | Use persistent URL (URI), ensure that the metadata exists even when the data is deleted. see [A2](https://www.go-fair.org/fair-principles/a2-metadata-accessible-even-data-no-longer-available/). In der Regel soll in dct:identifier der „Original-“URI der Datenstruktur hinterlegt werden| 
 | **title** | dct:title | IR S.16 1.1.6.2 | OK | Der Titel einer Datenstruktur oder einer Distribution wird in dct:title hinterlegt. Der Titel sollte dabei a) keine Metadaten, insbesondere keinen Zeit- und Ortsbezug enthalten (diese sollten in den dafür vorgesehenen Metadatenfeldern gemacht werden), b)  menschenlesbar sein. | 
-| **description** | dct:description | Sp S.20 Nr. 24  | OK |  Diese Eigenschaft enthält eine Beschreibung des Kataloges als Freitext. Diese Eigenschaft kann für parallel existierende Sprachversionen der Katalogbeschreibung wiederholt werden.  | 
-|  |  |  |  |   | 
-|  |  |  |  |   | 
-|  |  |  |  |   | 
-|  |  |  |  |   | 
+| **description** | dct:description | Sp S.20 Nr. 24  | OK |  Diese Eigenschaft enthält eine Beschreibung des Kataloges als Freitext. Diese Eigenschaft kann für parallel existierende Sprachversionen der Katalogbeschreibung wiederholt werden (xml:lang="de").  | 
+| **language** | dct:language | Sp S.20 Nr. 29 | OK | Diese Eigenschaft bezieht sich auf die Sprache, welche in der textuellen Beschreibung der Metadaten der dem Katalog zugehörigen Datenstrukturen Verwendung findet (z.B. Titel, Beschreibungen usw.). Diese Eigenschaft kann wiederholt werden, falls die Metadaten in verschiedenen Sprachen zur Verfügung stehen. Standard: [IETF (BCP47)](https://tools.ietf.org/html/bcp47) | 
+| **keywords** | dcat:keyword | Sp S.22 Nr. 43 | OK | Diese Eigenschaft enthält ein Schlagwort oder Schlüsselbegriff zur Beschreibung der Datenstruktur. Diese Eigenschaft kann für parallel existierende Sprachversionen von Schlagworten wiederholt werden. Comment: tags or key-value pairs; Insert upper limit against abuse. | 
+| **spatial** | dct:spatial | Sp S.25 Nr. 66 | OK | Dieses Eigenschaft bezieht sich auf eine geographische Region, welche durch die Datenstruktur abgedeckt wird.  | 
+| location |  |  |  |  | 
+| extent |  |  |  |  | 
+| resolution |  |  |  |  | 
+| **temporal** |  |  |  |  | 
+| reference_date |  |  |  | Standard: ISO 8601 prüfen ob UTC Offset inkludieren | 
+| ts_start |  |  |  | Comment: Check ISO 8601 | 
+| ts_end |  |  |  | Comment: Check ISO 8601 | 
+| ts_resolution |  |  |  | Separate the number and unit with a space | 
+| utc_timezone |  |  |  | NEW! Revise key / Specify best-practice / Comment: Check combination with start/end  | 
+|  |  |  |  |  | 
+|  |  |  |  |  | 
 
-* : OK / Specify best-practice / Comment: Free text field
-* **language**: OK / Standard: [IETF (BCP47)](https://tools.ietf.org/html/bcp47)
-* **keywords**: OK / Specify best-practice / Comment: tags or key-value pairs; Insert upper limit against abuse.
-* **spatial**: OK
-  * **location**: OK / Specify best-practice
-  * **extent**: OK / Specify best-practice
-  * **resolution**: OK / Specify best-practice
-* **temporal**: OK 
-  * **reference_date**: ja / eintrag überarbeiten / Standard: ISO 8601 prüfen ob UTC Offset inkludieren  / best-practice beispiele geben
-  * **start**: OK / Specify best-practice/ Comment: Check ISO 8601
-  * **end**: OK / Specify best-practice/ Comment: Check ISO 8601
-  * **resolution**: OK / Standard: Separate the number and unit with a space
-  * **utc_timezone**: NEW! Revise key / Specify best-practice / Comment: Check combination with start/end 
 ### sources and inputs
 * **sources**: OK
   * **name**: OK
