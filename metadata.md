@@ -19,8 +19,8 @@ Preliminary decisions per element in the current version are marked with (OK; Re
 | **language** | dct:language | Sp S.20 Nr. 29 | OK | Diese Eigenschaft bezieht sich auf die Sprache, welche in der textuellen Beschreibung der Metadaten der dem Katalog zugehörigen Datenstrukturen Verwendung findet (z.B. Titel, Beschreibungen usw.). Diese Eigenschaft kann wiederholt werden, falls die Metadaten in verschiedenen Sprachen zur Verfügung stehen. Standard: [IETF (BCP47)](https://tools.ietf.org/html/bcp47) | 
 | **keywords** | dcat:keyword | Sp S.22 Nr. 43 | OK | Diese Eigenschaft enthält ein Schlagwort oder Schlüsselbegriff zur Beschreibung der Datenstruktur. Diese Eigenschaft kann für parallel existierende Sprachversionen von Schlagworten wiederholt werden. Comment: tags or key-value pairs; Insert upper limit against abuse. | 
 | **spatial** | dct:spatial | Sp S.25 Nr. 66 | OK | Dieses Eigenschaft bezieht sich auf eine geographische Region, welche durch die Datenstruktur abgedeckt wird.  | 
-| location |  |  |  |  | 
-| extent |  |  |  |  | 
+| location | dct:location | IR S6 | OK | kann sowohl geometrische Ortsbezüge, als auch geografische Ortsbezüge per URI und strukturierte Adressanschriften aufnehmen. | 
+| extent | locn:geometry / locn:geographicName | IR S6 | OK | Meist wird der Ortsbezug in Form einer Geometrie (z.B. einer Bounding Box) vorliegen. | 
 | resolution |  |  |  |  | 
 | **temporal** |  |  |  |  | 
 | reference_date |  |  |  | Standard: ISO 8601 prüfen ob UTC Offset inkludieren | 
