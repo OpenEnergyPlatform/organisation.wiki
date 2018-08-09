@@ -6,6 +6,13 @@
 1. [DCAT-AP Validator](http://dcat-ap.semic.eu/dcat-ap_validator.html)
 1. [DCAT-AP.de Spezifikation](https://www.dcat-ap.de/def/dcatde/1.0.1/spec/specification.pdf)
 
+## Used Ontologies
+
+1. xmlns:dcterms="http://purl.org/dc/terms/" 
+1. xmlns:dcat="http://www.w3.org/ns/dcat#" 
+1. xmlns:locn="http://www.w3.org/ns/locn#"
+
+
 ## OEP-Metadata-Set v1.4 - discussion
 
 Presentation of the [current metadata version (v1.4)](https://github.com/OpenEnergyPlatform/examples/blob/5358a6b1abbd3e11d388cda84bbf86e2144136ef/metadata/oep_metadata_example_v1.4.sql) by RLI and discussion per element.  
