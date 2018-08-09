@@ -67,3 +67,8 @@ Preliminary decisions per element in the current version are marked with (OK; Re
     * **_metadata_version**: OK
     * **_metadata_license**: OK
     * **_metadata_license_url**: OK
+
+## Decisions
+
+* We use RDF-Turtle
+* 
