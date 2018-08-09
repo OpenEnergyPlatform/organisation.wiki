@@ -5,7 +5,7 @@
 1. [Deutscher IT-Planungsrats](https://www.it-planungsrat.de/SharedDocs/Sitzungen/DE/2018/Sitzung_26.html?pos=9)
 1. [DCAT-AP Validator](http://dcat-ap.semic.eu/dcat-ap_validator.html)
 1. [DCAT-AP.de Spezifikation](https://www.dcat-ap.de/def/dcatde/1.0.1/spec/specification.pdf)
-1. [DCAT-AP.de Konventionenhandbuch](https://www.dcat-ap.de/def/dcatde/1_0/implRules.pdf]
+1. [DCAT-AP.de Konventionenhandbuch](https://www.dcat-ap.de/def/dcatde/1_0/implRules.pdf)
 
 ## Used Ontologies
 
