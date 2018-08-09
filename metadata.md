@@ -6,6 +6,7 @@
 1. [DCAT-AP Validator](http://dcat-ap.semic.eu/dcat-ap_validator.html)
 1. [DCAT-AP.de Spezifikation](https://www.dcat-ap.de/def/dcatde/1.0.1/spec/specification.pdf)
 1. [DCAT-AP.de Konventionenhandbuch](https://www.dcat-ap.de/def/dcatde/1_0/implRules.pdf)
+1. [GeoDCAT-AP](https://joinup.ec.europa.eu/solution/dcat-application-profile-data-portals-europe/releases)
 
 ## Used Ontologies
 
@@ -29,7 +30,7 @@ Preliminary decisions per element in the current version are marked with (OK; Re
 | **spatial** | dct:spatial | Sp S.25 Nr. 66 | OK | Dieses Eigenschaft bezieht sich auf eine geographische Region, welche durch die Datenstruktur abgedeckt wird.  | 
 | location | dct:location | IR S6 | OK | kann sowohl geometrische Ortsbezüge, als auch geografische Ortsbezüge per URI und strukturierte Adressanschriften aufnehmen. | 
 | extent | locn:geometry / locn:geographicName | IR S6 | OK | Meist wird der Ortsbezug in Form einer Geometrie (z.B. einer Bounding Box) vorliegen. | 
-| resolution |  |  |  |  | 
+| resolution | rdfs:comment | Geo S.24 | https://github.com/OpenEnergyPlatform/organisation/issues/11 |  | 
 | **temporal** |  |  |  |  | 
 | reference_date |  |  |  | Standard: ISO 8601 prüfen ob UTC Offset inkludieren | 
 | ts_start |  |  |  | Comment: Check ISO 8601 | 
