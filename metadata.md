@@ -31,30 +31,30 @@ Preliminary decisions per element in the current version are marked with (OK; Re
 | location | dct:location | IR S6 | OK | kann sowohl geometrische Ortsbezüge, als auch geografische Ortsbezüge per URI und strukturierte Adressanschriften aufnehmen. | 
 | extent | locn:geometry / locn:geographicName | IR S6 | OK | Meist wird der Ortsbezug in Form einer Geometrie (z.B. einer Bounding Box) vorliegen. | 
 | resolution | rdfs:comment | Geo S.24 | https://github.com/OpenEnergyPlatform/organisation/issues/11 |  | 
-| **temporal** |  |  |  |  | 
+| **temporal** | dct:temporal |  | https://github.com/OpenEnergyPlatform/organisation/issues/13 |  | 
 | reference_date |  |  |  | Standard: ISO 8601 prüfen ob UTC Offset inkludieren | 
-| ts_start |  |  |  | Comment: Check ISO 8601 | 
-| ts_end |  |  |  | Comment: Check ISO 8601 | 
+| ts_start | dct:PeriodOfTime & schema:startDate | DCAT1.1 S.16 | OK | Ein Zeitintervall, welches durch Start- und Endzeitpunkt bezeichnet bzw. definiert ist. Comment: Check ISO 8601 | 
+| ts_end | dct:PeriodOfTime  & schema:endDate | DCAT1.1 S.16 | OK | Comment: Check ISO 8601 | 
 | ts_resolution |  |  |  | Separate the number and unit with a space | 
 | utc_timezone |  |  |  | NEW! Revise key / Specify best-practice / Comment: Check combination with start/end  | 
-| **sources** |  |  |  |  | 
+| **sources** | dct:source  |  | https://github.com/OpenEnergyPlatform/organisation/issues/14 |  | 
 | name |  |  |  |  | 
 | type |  |  |  | NEW! Specify best-practice (website, documentation, code) | 
 | description |  |  |  |  | 
 | url |  |  |  |  | 
-| license|  |  |  | Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/) | 
+| license |  |  |  | Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/) | 
 | copyright |  |  |  |  | 
-| **license** |  |  |  | Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/) | 
-| id |  |  |  | Standard: SPDX | 
-| name |  |  |  | if no ID | 
-| url |  |  |  | if no ID | 
-| instructions |  |  |  | Standard: [tldrlegal](https://tldrlegal.com) | 
-| copyright |  |  |  |  | 
-| **contributors** |  |  |  |  | 
+| **license** | dct:license |  |  | Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/) | 
+| id |  |  |  | Standard: SPDX and [DCAT](https://www.dcat-ap.de/def/licenses/20180514.html#1.0/) | 
+| _name_ |  |  |  | if no ID | 
+| _url_ |  |  |  | if no ID | 
+| instructions |  |  | Optional? | Standard: [tldrlegal](https://tldrlegal.com) | 
+| copyright | dcatde:originator |  | https://github.com/OpenEnergyPlatform/organisation/issues/15 |  | 
+| **contributors** | dct:contributor |  |  | Diese Eigenschaft verweist auf Stellen oder Personen, die die Daten bearbeitet haben (z.B. durch Formatierung derselben). | 
 | name |  |  |  | Comment: GitHub username possible | 
 | email |  |  |  | Comment: optional | 
 | date |  |  |  | Standard: ISO 8601 | 
-| comment |  |  |  |  | 
+| comment |  |  |  | https://github.com/OpenEnergyPlatform/organisation/issues/16 | 
 | **resources** |  |  |  |  | 
 | name |  |  |  |  | 
 | format |  |  |  |  | 
