@@ -38,11 +38,17 @@ Preliminary decisions per element in the current version are marked with (OK; Re
 | ts_resolution |  |  | https://github.com/OpenEnergyPlatform/organisation/issues/13 | Separate the number and unit with a space | 
 | utc_timezone |  |  | https://github.com/OpenEnergyPlatform/organisation/issues/13 | NEW! Revise key / Specify best-practice / Comment: Check combination with start/end  | 
 | **sources** | dct:source  |  | https://github.com/OpenEnergyPlatform/organisation/issues/14 |  | 
-| name |  |  |  |  | 
+| name | dct:title |  |  | This property contains a name given to the
+Catalogue Record. This property can be
+repeated for parallel language versions of
+the name. | 
 | type |  |  |  | NEW! Specify best-practice (website, documentation, code) | 
-| description |  |  |  |  | 
+| description | dct:description |  |  | This property contains a free-text account
+of the Dataset. This property can be
+repeated for parallel language versions of
+the description. | 
 | url |  |  |  |  | 
-| license |  |  |  | Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/) | 
+| license | dct:accessRights & dct:RightsStatement |  |  | Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/) ... This property refers to information that indicates whether the Dataset is open data, has access restrictions or is not public. A controlled vocabulary with three members (:public, restricted, :non-public) will be created and maintained by the Publications Office of the EU.| 
 | copyright |  |  |  |  | 
 | **license** | dct:license |  |  | Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/) | 
 | id |  |  |  | Standard: SPDX and [DCAT](https://www.dcat-ap.de/def/licenses/20180514.html#1.0/) | 
