@@ -49,7 +49,7 @@ Preliminary decisions per element in the current version are marked with (OK; Re
 | _name_ |  |  | https://github.com/OpenEnergyPlatform/organisation/issues/17 | if no ID | 
 | _url_ | dct:LicenseDocument | DCAT-ap_1.1 p.14 |  | if no ID | 
 | instructions | dcatde:licenseAttributionByText | IR S.23 | Optional? https://github.com/OpenEnergyPlatform/organisation/issues/17 | Standard: [tldrlegal](https://tldrlegal.com) | 
-| copyright | dcatde:originator & |  | https://github.com/OpenEnergyPlatform/organisation/issues/15 |  | 
+| copyright | dcatde:originator (foaf:Agent) | IR S.27 | https://github.com/OpenEnergyPlatform/organisation/issues/15 |  | 
 | **contributors** | dct:contributor |  |  | Diese Eigenschaft verweist auf Stellen oder Personen, die die Daten bearbeitet haben (z.B. durch Formatierung derselben). | 
 | name |  |  |  | Comment: GitHub username possible | 
 | email |  |  |  | Comment: optional | 
