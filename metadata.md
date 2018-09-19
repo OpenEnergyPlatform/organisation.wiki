@@ -43,10 +43,7 @@ Catalogue Record. This property can be
 repeated for parallel language versions of
 the name. | 
 | type |  |  |  | NEW! Specify best-practice (website, documentation, code) | 
-| description | dct:description |  |  | This property contains a free-text account
-of the Dataset. This property can be
-repeated for parallel language versions of
-the description. | 
+| description | dct:description |  |  | This property contains a free-text account of the Dataset. This property can be repeated for parallel language versions of the description. | 
 | url |  |  |  |  | 
 | license | dct:accessRights & dct:RightsStatement |  |  | Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/) ... This property refers to information that indicates whether the Dataset is open data, has access restrictions or is not public. A controlled vocabulary with three members (:public, restricted, :non-public) will be created and maintained by the Publications Office of the EU.| 
 | copyright |  |  |  |  | 
