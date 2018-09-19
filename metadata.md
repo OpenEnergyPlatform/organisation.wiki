@@ -48,7 +48,7 @@ Preliminary decisions per element in the current version are marked with (OK; Re
 | id |  |  |  | Standard: SPDX and [DCAT](https://www.dcat-ap.de/def/licenses/20180514.html#1.0/) | 
 | _name_ |  |  |  | if no ID | 
 | _url_ |  |  |  | if no ID | 
-| instructions |  |  | Optional? | Standard: [tldrlegal](https://tldrlegal.com) | 
+| instructions | dcatde:licenseAttributionByText | IR S.23 | Optional? | Standard: [tldrlegal](https://tldrlegal.com) | 
 | copyright | dcatde:originator |  | https://github.com/OpenEnergyPlatform/organisation/issues/15 |  | 
 | **contributors** | dct:contributor |  |  | Diese Eigenschaft verweist auf Stellen oder Personen, die die Daten bearbeitet haben (z.B. durch Formatierung derselben). | 
 | name |  |  |  | Comment: GitHub username possible | 
