@@ -42,9 +42,9 @@ Preliminary decisions per element in the current version are marked with (OK; Re
 repeated for parallel language versions of the name. | 
 | type |  |  |  | NEW! Specify best-practice (website, documentation, code) | 
 | description | dct:description |  |  | This property contains a free-text account of the Dataset. This property can be repeated for parallel language versions of the description. | 
-| url |  |  |  |  | 
+| url | dcat:landingPage |  |  | This property refers to a web page that provides access to the Dataset, its Distributions and/or additional information. It is intended to point to a landing page at the original data provider, not to a page on a site of a third party, such as an aggregator. | 
 | license | dct:accessRights & dct:RightsStatement |  |  | Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/) ... This property refers to information that indicates whether the Dataset is open data, has access restrictions or is not public. A controlled vocabulary with three members (:public, restricted, :non-public) will be created and maintained by the Publications Office of the EU.| 
-| copyright |  |  |  |  | 
+| copyright | dct:accessRights & dct:RightsStatement |  |  | This property refers to information that indicates whether the Dataset is open data, has access restrictions or is not public. A controlled vocabulary with three members (:public, :restricted, :non-public) will be created and maintained by the Publications Office of the EU. | 
 | **license** | dct:license |  |  | Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/) | 
 | id |  |  |  | Standard: SPDX and [DCAT](https://www.dcat-ap.de/def/licenses/20180514.html#1.0/) | 
 | _name_ |  |  |  | if no ID | 
