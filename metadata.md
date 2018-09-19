@@ -55,14 +55,14 @@ Preliminary decisions per element in the current version are marked with (OK; Re
 | email | dcat:contactPoint (vCard:Kind) | IR S.26 | https://github.com/OpenEnergyPlatform/organisation/issues/18 | Comment: optional | 
 | date |  |  | https://github.com/OpenEnergyPlatform/organisation/issues/18 | Standard: ISO 8601 | 
 | comment |  |  | https://github.com/OpenEnergyPlatform/organisation/issues/18 | https://github.com/OpenEnergyPlatform/organisation/issues/16 | 
-| **resources** |  |  |  |  | 
-| name |  |  |  |  | 
-| format |  |  |  |  | 
+| **resources** |  |  | https://github.com/OpenEnergyPlatform/organisation/issues/19 | https://github.com/GovDataOfficial | 
+| name |  |  | https://github.com/OpenEnergyPlatform/organisation/issues/19 |  | 
+| format |  |  | https://github.com/OpenEnergyPlatform/organisation/issues/19 |  | 
 | encoding |  |  |  |  | 
 | fields |  |  |  |  | 
 | _name_ |  |  |  |  | 
 | _description_ |  |  |  |  | 
-| _type_ |  |  |  |  | 
+| _type_ | dcat:mediaType | DCAT-ap_1.1 p.14 |  |  | 
 | _unit_ |  |  |  |  | 
 
   * **_comment:**: OK / Comment: Comments start with an underscore
