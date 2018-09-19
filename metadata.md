@@ -44,12 +44,12 @@ Preliminary decisions per element in the current version are marked with (OK; Re
 | url | dcat:landingPage | DCAT-ap_1.1 p.13 | https://github.com/OpenEnergyPlatform/organisation/issues/14 | This property refers to a web page that provides access to the Dataset, its Distributions and/or additional information. It is intended to point to a landing page at the original data provider, not to a page on a site of a third party, such as an aggregator. | 
 | license | dct:accessRights & dct:RightsStatement | DCAT-ap_1.1 p.13 | https://github.com/OpenEnergyPlatform/organisation/issues/14 | Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/) ... This property refers to information that indicates whether the Dataset is open data, has access restrictions or is not public. A controlled vocabulary with three members (:public, restricted, :non-public) will be created and maintained by the Publications Office of the EU.| 
 | copyright | dct:accessRights & dct:RightsStatement | DCAT-ap_1.1 p.13 | https://github.com/OpenEnergyPlatform/organisation/issues/14 | This property refers to information that indicates whether the Dataset is open data, has access restrictions or is not public. A controlled vocabulary with three members (:public, :restricted, :non-public) will be created and maintained by the Publications Office of the EU. | 
-| **license** | dct:license |  |  | Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/) | 
-| id |  |  |  | Standard: SPDX and [DCAT](https://www.dcat-ap.de/def/licenses/20180514.html#1.0/) | 
-| _name_ |  |  |  | if no ID | 
-| _url_ |  |  |  | if no ID | 
-| instructions | dcatde:licenseAttributionByText | IR S.23 | Optional? | Standard: [tldrlegal](https://tldrlegal.com) | 
-| copyright | dcatde:originator |  | https://github.com/OpenEnergyPlatform/organisation/issues/15 |  | 
+| **license** | dct:license & dct:LicenseDocument | DCAT-ap_1.1 p.14 | https://github.com/OpenEnergyPlatform/organisation/issues/17 | Comment: complete name and license id in brackets. Standard: [SPDX License List](https://spdx.org/licenses/) | 
+| id | dct:license |  | https://github.com/OpenEnergyPlatform/organisation/issues/17 | Standard: SPDX and [DCAT](https://www.dcat-ap.de/def/licenses/20180514.html#1.0/) | 
+| _name_ |  |  | https://github.com/OpenEnergyPlatform/organisation/issues/17 | if no ID | 
+| _url_ | dct:LicenseDocument | DCAT-ap_1.1 p.14 |  | if no ID | 
+| instructions |  |  | Optional? https://github.com/OpenEnergyPlatform/organisation/issues/17 | Standard: [tldrlegal](https://tldrlegal.com) | 
+| copyright | dcatde:originator & |  | https://github.com/OpenEnergyPlatform/organisation/issues/15 |  | 
 | **contributors** | dct:contributor |  |  | Diese Eigenschaft verweist auf Stellen oder Personen, die die Daten bearbeitet haben (z.B. durch Formatierung derselben). | 
 | name |  |  |  | Comment: GitHub username possible | 
 | email |  |  |  | Comment: optional | 
