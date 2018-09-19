@@ -51,8 +51,7 @@ Preliminary decisions per element in the current version are marked with (OK; Re
 | instructions | dcatde:licenseAttributionByText | IR S.23 | Optional? https://github.com/OpenEnergyPlatform/organisation/issues/17 | Standard: [tldrlegal](https://tldrlegal.com) | 
 | copyright | dcatde:originator (foaf:Agent) | IR S.27 | https://github.com/OpenEnergyPlatform/organisation/issues/15 |  | 
 | **contributors** | dct:contributor | IR S.27 | https://github.com/OpenEnergyPlatform/organisation/issues/18 | Diese Eigenschaft verweist auf Stellen oder Personen, die die Daten bearbeitet haben (z.B. durch Formatierung derselben). | 
-| name | dct:contributor (foaf:Agent) & (foaf:Person) | IR S.27 |  | Comment: GitHub username possible Kommentar: Stellen oder Personen, die die Daten
-bearbeitet haben.| 
+| name | dct:contributor (foaf:Agent) & (foaf:Person) | IR S.27 |  | Comment: GitHub username possible Kommentar: Stellen oder Personen, die die Daten bearbeitet haben.| 
 | email | dcat:contactPoint (vCard:Kind) | IR S.26 | https://github.com/OpenEnergyPlatform/organisation/issues/18 | Comment: optional | 
 | date |  |  | https://github.com/OpenEnergyPlatform/organisation/issues/18 | Standard: ISO 8601 | 
 | comment |  |  | https://github.com/OpenEnergyPlatform/organisation/issues/18 | https://github.com/OpenEnergyPlatform/organisation/issues/16 | 
