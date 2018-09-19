@@ -35,8 +35,8 @@ Preliminary decisions per element in the current version are marked with (OK; Re
 | reference_date |  |  |  | Standard: ISO 8601 prüfen ob UTC Offset inkludieren | 
 | ts_start | dct:PeriodOfTime & schema:startDate | DCAT1.1 S.16 | OK | Ein Zeitintervall, welches durch Start- und Endzeitpunkt bezeichnet bzw. definiert ist. Comment: Check ISO 8601 | 
 | ts_end | dct:PeriodOfTime  & schema:endDate | DCAT1.1 S.16 | OK | Comment: Check ISO 8601 | 
-| ts_resolution |  |  |  | Separate the number and unit with a space | 
-| utc_timezone |  |  |  | NEW! Revise key / Specify best-practice / Comment: Check combination with start/end  | 
+| ts_resolution |  |  | https://github.com/OpenEnergyPlatform/organisation/issues/13 | Separate the number and unit with a space | 
+| utc_timezone |  |  | https://github.com/OpenEnergyPlatform/organisation/issues/13 | NEW! Revise key / Specify best-practice / Comment: Check combination with start/end  | 
 | **sources** | dct:source  |  | https://github.com/OpenEnergyPlatform/organisation/issues/14 |  | 
 | name |  |  |  |  | 
 | type |  |  |  | NEW! Specify best-practice (website, documentation, code) | 
