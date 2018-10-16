@@ -1,4 +1,4 @@
-## Categories
+## Specification Categories OEP
 
 §1 Documentation wanted
 
