@@ -1,4 +1,4 @@
-## Specification Categories OEP
+## OEP Specification Categories
 
 §1 Documentation wanted
 
@@ -17,3 +17,7 @@
 §8 Ontology Review
 
 §9 Metadata Development
+
+
+## User Specification Categories
+
