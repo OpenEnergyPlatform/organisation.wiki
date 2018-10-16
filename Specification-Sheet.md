@@ -21,3 +21,14 @@
 
 ## User Specification Categories
 
+Feature
+
+Function to modify dataset
+
+IO
+
+Metadata
+
+References
+
+Other
