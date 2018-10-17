@@ -10,25 +10,18 @@
                    
 §5 Data Review Process
 
-§6 Restructuring Code
+§6 Feature
 
 §7 Code Review wanted
 
 §8 Ontology Review
 
-§9 Metadata Development
+§9 Metadata
 
+§10 Function to modify dataset
 
-## User Specification Categories
+§11 IO
 
-Feature
+§12 References
 
-Function to modify dataset
-
-IO
-
-Metadata
-
-References
-
-Other
+§13 other
