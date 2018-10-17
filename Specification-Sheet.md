@@ -10,7 +10,7 @@
                    
 §5 Data Review Process
 
-§6 Feature
+§6 IO
 
 §7 Code Review wanted
 
@@ -18,9 +18,9 @@
 
 §9 Metadata
 
-§10 Function to modify dataset
+§10 Feature
 
-§11 IO
+§11 Function to modify dataset
 
 §12 References
 
