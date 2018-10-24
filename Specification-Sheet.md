@@ -25,3 +25,50 @@
 §12 References
 
 §13 other
+
+
+## Suggested Changes
+
+- *new* §14 Factsheets
+- *new* §15 OEP Layout (design, structure of website)
+- aggregate smaller groups and create subcategories instead
+- §3 Ontology ~~Addons~~ => §3 Ontology
+- ~~§7 Code Review wanted~~ => §13 other
+- ? ~~§6 IO~~ + ~~§11 Functions to modify~~ => combine as "Data Modification" ? 
+- finally drop all § numbers and order by number of issues (github issues + AP 1.1 & AP 1.2)
+
+The changes would result in the following categories:
+
+- Features (20+6)
+- Bugfixes (21+0)
+- Metadata Development (11+8)
+- Documentation wanted (11+5)
+- OEP Layout (15+0)
+- other (9+5)
+- Ontology (11+1)
+- Function to modify dataset (1+10)
+- Licensing Issue (5+2)
+- IO (3+4)
+- References (1+5)
+- Data Review Process (2+2)
+- Factsheets (55+0)
+
+If "IO" and "Function to modify dataset" were combined to "Data Modification":
+
+- Features (20+6)
+- Bugfixes (21+0)
+- Metadata Development (11+8)
+- Data Modification (4+14)
+
+   Function to modify dataset (1+10)
+
+   IO (3+4)
+
+- Documentation wanted (11+5)
+- OEP Layout (15+0)
+- other (9+5)
+- Ontology (11+1)
+- Licensing Issue (5+2)
+- References (1+5)
+- Data Review Process (2+2)
+- Factsheets (55+0)
