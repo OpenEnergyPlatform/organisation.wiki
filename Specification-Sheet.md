@@ -1,5 +1,21 @@
 ## OEP Specification Categories
 
+- Features (20+6)
+- Bugfixes (21+0)
+- Metadata Development (11+10)
+- Documentation wanted (11+6)
+- OEP Layout (15+0)
+- other (9+5)
+- IO (3+11)
+- Ontology (11+1)
+- Function to modify dataset (1+11)
+- Licensing Issue (5+2)
+- References (1+5)
+- Data Review Process (2+2)
+- Factsheets (55+0)
+
+## History
+
 §1 Documentation wanted
 
 §2 Bugfixes
@@ -26,7 +42,6 @@
 
 §13 other
 
-
 ## Suggested Changes
 
 - *new* §14 Factsheets
@@ -39,19 +54,6 @@
 
 The changes would result in the following categories:
 
-- Features (20+6)
-- Bugfixes (21+0)
-- Metadata Development (11+10)
-- Documentation wanted (11+6)
-- OEP Layout (15+0)
-- other (9+5)
-- IO (3+11)
-- Ontology (11+1)
-- Function to modify dataset (1+11)
-- Licensing Issue (5+2)
-- References (1+5)
-- Data Review Process (2+2)
-- Factsheets (55+0)
 
 If "IO" and "Function to modify dataset" were combined to "Data Modification":
 
