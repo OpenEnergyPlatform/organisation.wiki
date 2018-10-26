@@ -42,7 +42,7 @@
 
 §13 other
 
-## Suggested Changes
+### Suggested Changes
 
 - *new* §14 Factsheets
 - *new* §15 OEP Layout (design, structure of website)
