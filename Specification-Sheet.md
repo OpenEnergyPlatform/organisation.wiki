@@ -1,7 +1,7 @@
 ## OEP Specification Categories
 
-- Features (21+6)
-- Metadata Development (11+10)
+- Features (22+6)
+- Metadata Development (10+10)
 - Documentation wanted (14+6)
 - Bugfixes (18+0)
 - OEP Layout (16+0)
