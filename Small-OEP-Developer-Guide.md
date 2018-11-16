@@ -16,7 +16,7 @@ Feinheit: Für die einzelnen Apps gibt es eigene Base-Dateien. Wir sollten nicht
 
 Falls noch nicht geschehen, das OEP-Repository clonen:
 
-`    git clone git@github.com:OpenEnergyPlatform/oeplatform.git`
+`    git clone https://github.com/OpenEnergyPlatform/oeplatform.git`
 
 und in das Verzeichnis wechseln:
 
