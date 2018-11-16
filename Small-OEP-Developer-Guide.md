@@ -16,11 +16,11 @@ Feinheit: Für die einzelnen Apps gibt es eigene Base-Dateien. Wir sollten nicht
 
 Falls noch nicht geschehen, das OEP-Repository clonen:
 
-    <git clone git@github.com:OpenEnergyPlatform/oeplatform.git>
+    `git clone git@github.com:OpenEnergyPlatform/oeplatform.git`
 
 und in das Verzeichnis wechseln:
 
-    <cd oeplatform>
+    `cd oeplatform`
 
 Unmittelbar, nachdem man sich ein Issue aussucht, sollte im Issue angekündigt werden, dass es jetzt in Bearbeitung ist, damit Arbeit nicht doppelt gemacht wird und es auch zu keinen Konflikten kommt. 
 
@@ -33,7 +33,7 @@ In views.py sucht man nach der Methode und findet die Render-Methode mit dem htm
 
 In git wird ein neuer feature-branch geöffnet und dorthin gewechselt:
 
-    <git checkout -b feature/newfeaturebranchname>
+`    git checkout -b feature/newfeaturebranchname`
 
 Der Fehler in der Datei wird behoben. Dann zum Anzeigen, welche Datei wir geändert haben:
 
