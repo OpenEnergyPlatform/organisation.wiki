@@ -12,7 +12,7 @@ Feinheit: Für die einzelnen Apps gibt es eigene Base-Dateien. Wir sollten nicht
 
 
 # Workflow Issue in der OEP bearbeiten
-(Beispiel eines Tippfehlers auf der Seite)
+(Zum Beispiel bei einem Tippfehler auf der Seite)
 
 Falls noch nicht geschehen, das OEP-Repository clonen:
 
@@ -67,4 +67,4 @@ und ob ein merge mit develop Konflikte wirft:
 
 `    git merge develop`
 
-Wenn keine Konflikte entstanden sind, kann der Pull-Request in GitHub gestellt werden. In der Dropdownliste der Branches eigenen Branch auswählen und mit einer netten Botschaft und Beschreibung, um einen Pull nach develop bitten. Pull requests sollten am besten thematisch gruppiert, in kleinen Paketen gestellt werden, damit Martin nicht ständig beschäftigt ist, Pull-Requests zu bearbeiten. Aber auch keine riesigen Pakete schnüren. Wenn ein Pull-request akzeptiert wurde, kann der Feature-Branch gelöscht und das Issue geschlossen werden.
+Wenn keine Konflikte entstanden sind, kann der Pull-Request in GitHub gestellt werden. In der Dropdownliste der Branches eigenen Branch auswählen und mit einer netten Botschaft und Beschreibung, um einen Pull nach develop bitten. Pull requests sollten am besten thematisch gruppiert, in kleinen Paketen gestellt werden, damit der Hauptentwickler nicht ständig beschäftigt ist, Pull-Requests zu bearbeiten. Riesige Pakete zu schnüren ist aber auch nicht hilfreich. Wenn ein Pull-request akzeptiert wurde, kann der Feature-Branch gelöscht und das Issue geschlossen werden.
