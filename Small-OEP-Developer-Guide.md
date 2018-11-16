@@ -66,6 +66,7 @@ Der Commit wird auf gitHub im entsprechenden neuen Branch sichtbar und im Issue 
 und ob ein merge mit develop Konflikte wirft:
 
 `    git checkout develop`
+
 `    git merge feature/newfeaturebranchname`
 
 Wenn keine Konflikte entstanden sind, kann der Pull-Request in GitHub gestellt werden. In der Dropdownliste der Branches eigenen Branch auswählen und mit einer netten Botschaft und Beschreibung, um einen Pull nach develop bitten. Pull requests sollten am besten thematisch gruppiert, in kleinen Paketen gestellt werden, damit der Hauptentwickler nicht ständig beschäftigt ist, Pull-Requests zu bearbeiten. Riesige Pakete zu schnüren ist aber auch nicht hilfreich. Wenn ein Pull-request akzeptiert wurde, kann der Feature-Branch gelöscht und das Issue geschlossen werden.
