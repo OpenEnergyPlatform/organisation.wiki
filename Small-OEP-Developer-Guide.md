@@ -16,11 +16,11 @@ Feinheit: Für die einzelnen Apps gibt es eigene Base-Dateien. Wir sollten nicht
 
 Falls noch nicht geschehen, das OEP-Repository clonen:
 
-    `git clone git@github.com:OpenEnergyPlatform/oeplatform.git`
+`    git clone git@github.com:OpenEnergyPlatform/oeplatform.git`
 
 und in das Verzeichnis wechseln:
 
-    `cd oeplatform`
+`    cd oeplatform`
 
 Unmittelbar, nachdem man sich ein Issue aussucht, sollte im Issue angekündigt werden, dass es jetzt in Bearbeitung ist, damit Arbeit nicht doppelt gemacht wird und es auch zu keinen Konflikten kommt. 
 
@@ -37,34 +37,34 @@ In git wird ein neuer feature-branch geöffnet und dorthin gewechselt:
 
 Der Fehler in der Datei wird behoben. Dann zum Anzeigen, welche Datei wir geändert haben:
 
-    <git status>
+`    git status`
 
 Datei für den Commit hinzufügen:
 
-    <git add dateipfad>
+`    git add dateipfad`
 
 und schließlich committen:
 
-    <git commit>
+`    git commit`
 
 Ein Texteditor öffnet sich. In die Commitnachricht wird in der ersten Zeile (nach Konvention) im imperativ formuliert, was getan wurde. Danach folgt eine Referenz auf das Issue, das hiermit bearbeitet wurde. Dafür reicht eine Raute und die nummer des Issue. Also zum Beispiel:
 
-    <fix typo #123  >
+`    fix typo #123  `
 
 Bei umfangreicheren Änderungen folgt eine ausführliche Beschreibung, was genau getan wurde, nach einer Leerzeile darunter. Mit speichern und schließen der Commitnachricht ist der commit gültig. Danach kann hochgeladen werden:
 
-    <git push>
+`    git push`
 
 Wirft einen Fehler, weil der Branch beim ersten Upload noch nicht als Upstream gesetzt wurde. Daher:
 
-    <git push -u origin feature/newfeaturebranchname>
+`    git push -u origin feature/newfeaturebranchname`
 
 Der Commit wird auf gitHub im entsprechenden neuen Branch sichtbar und im Issue wird bei korrekter #Nummer automatisch der Commit referenziert. Bevor man einen pull-request losschickt, überprüft man lokal nochmal, ob es Änderungen gab
 
-    <git pull>
+`    git pull`
 
 und ob ein merge mit develop Konflikte wirft:
 
-    <git merge develop>
+`    git merge develop`
 
 Wenn keine Konflikte entstanden sind, kann der Pull-Request in GitHub gestellt werden. In der Dropdownliste der Branches eigenen Branch auswählen und mit einer netten Botschaft und Beschreibung, um einen Pull nach develop bitten. Pull requests sollten am besten thematisch gruppiert, in kleinen Paketen gestellt werden, damit Martin nicht ständig beschäftigt ist, Pull-Requests zu bearbeiten. Aber auch keine riesigen Pakete schnüren. Wenn ein Pull-request akzeptiert wurde, kann der Feature-Branch gelöscht und das Issue geschlossen werden.
