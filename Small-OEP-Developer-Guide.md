@@ -24,10 +24,9 @@ und in das Verzeichnis wechseln:
 
 Unmittelbar, nachdem man sich ein Issue aussucht, sollte im Issue angekündigt werden, dass es jetzt in Bearbeitung ist, damit Arbeit nicht doppelt gemacht wird und es auch zu keinen Konflikten kommt. 
 
-Für das nachschlagen einer URL schauen wir in die datei /dataedit/urls.py, 
+Für das nachschlagen einer URL schauen wir in die Datei oeplatform/oeplatform/urls.py.
 
-Der Pfad für die URL (bzw. der Teil nach https://openenergy-platform.org/dataedit/) beginnt mit ^ und endet mit $. Dach heißt, hier fängt der Pfad an, Dollar, hier hört er auf. z.B. ^$ zeigt beispielsweise auf  https://openenergy-platform.org/dataedit selbst.
-In der selben Zeile steht eine View-Methode. In diesem Beispiel: views.overview
+Die URL im Web hat folgende Form  https://openenergy-platform.org/ * (z.B.  https://openenergy-platform.org/dataedit/) um den Text des Sterns zu finden muss zwischen ^ und / geschaut werden, ist es die Startseite haben wir nur ^. In der selben Zeile steht eine Methode. Diese Methode findet sich nun in dem Ordner des Namensdes Sterns (bei der Startseite, in dem Ordner "base"). In diesem Ordner liegt wiederum eine Datei urls.py. Der Pfad für die URL (bzw. der Teil nach https://openenergy-platform.org/dataedit/) beginnt mit ^ und endet mit $. Dach heißt, hier fängt der Pfad an, Dollar, hier hört er auf. z.B. ^$ zeigt beispielsweise auf https://openenergy-platform.org/ selbst. In der selben Zeile steht eine View-Methode. In diesem Beispiel: views.overview."
 
 In views.py sucht man nach der Methode und findet die Render-Methode mit dem html-template dataedit/dataedit_choices.html. Diese Datei muss verändert werden, um die Seite hinter der entsprechenden URL zu ändern.  
 
